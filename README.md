@@ -1,1 +1,0 @@
-# Smart-campus-intelligent-system
